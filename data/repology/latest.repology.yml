@@ -50,6 +50,32 @@
     - fallback-mnt-alpine@repology
   licenses:
     - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: qman
+  binname: qman
+  visiblename: qman
+  version: 1.5.1
+  origversion: 1.5.1-r2
+  status: newest
+  summary: Modern man page viewer for the terminal
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: qman
+  binname: qman-doc
+  visiblename: qman-doc
+  version: 1.5.1
+  origversion: 1.5.1-r2
+  status: newest
+  summary: Modern man page viewer for the terminal (documentation)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - BSD-2-Clause
 - repo: alpine_edge
   subrepo: community
   srcname: qman
